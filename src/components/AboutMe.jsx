@@ -40,9 +40,6 @@ const AboutMe = () => {
             risks. With QuickBooks integration, I simplify accounting so
             businesses can focus on scaling.
           </p>
-          <button className="inline-flex items-center justify-center px-8 py-3 text-base font-semibold text-white bg-gradient-to-r from-orange-500 to-pink-500 rounded-full shadow-lg hover:from-orange-600 hover:to-pink-600 transition-all duration-300 transform hover:scale-105">
-            Visit My LMS
-          </button>
         </motion.div>
       </div>
     </div>
