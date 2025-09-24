@@ -85,20 +85,28 @@ const Services = () => {
           {services.map((item, index) => (
             <div
               key={index}
-              className="bg-gray-800/20 backdrop-blur-md p-6 rounded-xl shadow-lg hover:scale-105 transition-transform duration-300 font-light"
+              className="group relative bg-gray-800/20 backdrop-blur-md p-6 rounded-xl shadow-lg font-light transition-all duration-300 transform hover:scale-105"
               data-aos="fade-up"
-              data-aos-delay={index * 200} // har card ek ek karke aayega
+              data-aos-delay={index * 200}
               data-aos-duration="800"
             >
-              <div className="mb-4 flex flex-col justify-center items-center">
-                {item.icon}
+              <div className="absolute inset-0 rounded-xl border border-transparent group-hover:border-gray-500 transition-all duration-300"></div>
+
+              {/* Using a pseudo-element for the border effect */}
+              {/* This is a more complex but smoother approach */}
+              <div className="absolute inset-0 rounded-xl border-[5px] border-transparent group-hover:border-purple-600 transition-all duration-400 ease-in-out"></div>
+              
+              <div className="relative z-10">
+                <div className="mb-4 flex flex-col justify-center items-center">
+                  {item.icon}
+                </div>
+                <h3 className="text-xl font-semibold mb-2 text-center">
+                  {item.service}
+                </h3>
+                <p className="text-gray-300 text-sm leading-relaxed text-center">
+                  {item.description}
+                </p>
               </div>
-              <h3 className="text-xl font-semibold mb-2 text-center">
-                {item.service}
-              </h3>
-              <p className="text-gray-300 text-sm leading-relaxed text-center">
-                {item.description}
-              </p>
             </div>
           ))}
         </div>

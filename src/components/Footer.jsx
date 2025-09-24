@@ -58,7 +58,7 @@ const Footer = () => {
             data-aos-delay="800"
           >
             <a
-              href="#"
+              href="https://wa.me/message/VC3B4UX3ADZEM1"
               className="w-12 h-12 flex items-center justify-center rounded-full bg-gradient-to-tr from-purple-500 to-blue-500 text-white shadow-lg shadow-purple-600/40 hover:scale-110 transition duration-300"
               aria-label="YouTube"
             >
